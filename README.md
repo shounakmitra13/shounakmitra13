@@ -1,19 +1,103 @@
+
 <h1 align="center">Hi 👋, I'm Shounak Mitra</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
 
-- 🔭 I’m currently working on **a Full Stack project**
+<h3 align="center">RPA / IPA Developer | Azure AI Foundry | GenAI | Java Backend Development</h3>
 
-- 🌱 I’m currently learning **Machine Learning**
-
-- 📫 How to reach me **mitra.shounak13@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shounak mitra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shounak mitra" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/shounak__mitra13" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="shounak__mitra13" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shounakmitra13&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=RPA+%2F+IPA+Developer;Building+Python+Automation+Solutions;Exploring+Azure+AI+Foundry;GenAI+%7C+LLMs+%7C+RAG;Java+%7C+Spring+Boot+%7C+Microservices" alt="Typing SVG" />
+  </a>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=shounakmitra13&show_icons=true&locale=en&layout=compact" alt="shounakmitra13" /></p>
+---
+
+### About Me
+
+I'm a **System Engineer at TCS**, working in the Intelligent Automation domain, focusing on RPA/IPA development using Python and Microsoft Power Automate Desktop (PAD). I also work with **Azure AI Foundry** and explore Generative AI technologies, including LLMs and RAG. Additionally, I have an interest in backend development using **Java, Spring Boot, and PL/SQL**.
+
+- 🔭 Working on **Intelligent Automation, Python bots, and PAD migration**
+- 🌱 Exploring **Azure AI Foundry, GenAI, LLMs, and RAG**
+- 💻 Working with **Java, Spring Boot, Microservices, SQL, and PL/SQL**
+- 📫 Reach me at **mitra.shounak13@gmail.com**
+
+### Connect with Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/shounak-mitra-978359220" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="35" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/shounak__mitra13" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" height="35" alt="LeetCode" />
+  </a>
+  <a href="https://github.com/shounakmitra13" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="35" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+### Languages and Technologies
+
+**1. Intelligent Automation & Cloud**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,azure" alt="Python and Azure" />
+</p>
+
+- RPA / IPA Development
+- Python Automation
+- Microsoft Power Automate Desktop (PAD)
+- Microsoft Azure
+
+**2. Generative AI & AI Engineering**
+
+- Azure AI Foundry
+- Generative AI and Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Embeddings and Vector Databases (ChromaDB)
+
+**3. Backend Development & Databases**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring" alt="Java and Spring" />
+</p>
+
+- Java and J2EE
+- Spring Boot
+- Microservices Architecture
+- SQL and PL/SQL
+
+**4. Tools & Platforms**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,kubernetes,vscode" alt="Tools and Platforms" />
+</p>
+
+---
+
+### GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shounakmitra13&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shounakmitra13&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shounakmitra13&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+### Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shounakmitra13/shounakmitra13/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+</p>
+
+<p align="center">
+  <i>Thanks for visiting my profile! Feel free to explore my repositories.</i>
+</p>
