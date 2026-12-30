@@ -17,7 +17,7 @@
 
 ### About Me
 
-I'm a **System Engineer at TCS**, working in the Intelligent Automation domain, focusing on RPA/IPA development using Python and Microsoft Power Automate Desktop (PAD). I also work with **Azure AI Foundry** and explore Generative AI technologies, including LLMs and RAG. Additionally, I have an interest in backend development using **Java, Spring Boot, and PL/SQL**.
+I'm a **Robotic Process Automation Engineer** interested in building intelligent automation solutions and streamlining business processes through **Python, RPA, and IPA technologies**, including Microsoft Power Automate Desktop (PAD). I also work with **Azure AI Foundry** and explore Generative AI, including LLMs and RAG. Alongside automation and AI, I have an interest in backend engineering with **Java, Spring Boot, Microservices, and PL/SQL**.
 
 - 🔭 Working on **Intelligent Automation, Python bots, and PAD migration**
 - 🌱 Exploring **Azure AI Foundry, GenAI, LLMs, and RAG**
